@@ -1,0 +1,74 @@
+[
+    {
+        "character_name": "URA Finals",
+        "event_types": [
+            {
+                "type_name": "Events With Choices",
+                "events": [
+                    {
+                        "event_name": "Exhilarating! What a Scoop!",
+                        "options": [
+                            {
+                                "choice": "Top Option",
+                                "effects": [
+                                    "Stamina +10",
+                                    "Etsuko Otonashi bond +5"
+                                ]
+                            },
+                            {
+                                "choice": "Bottom Option",
+                                "effects": [
+                                    "Guts +10",
+                                    "Etsuko Otonashi bond +5"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "event_name": "A Trainer's Knowledge",
+                        "options": [
+                            {
+                                "choice": "Top Option",
+                                "effects": [
+                                    "Power +10",
+                                    "Etsuko Otonashi bond +5"
+                                ]
+                            },
+                            {
+                                "choice": "Bottom Option",
+                                "effects": [
+                                    "Speed +10",
+                                    "Etsuko Otonashi bond +5"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "event_name": "Best Foot Forward!",
+                        "options": [
+                            {
+                                "choice": "Top Option",
+                                "effects": [
+                                    "Energy -10",
+                                    "Power +20",
+                                    "Guts +20",
+                                    "Beeline Burst hint +1",
+                                    "(random) Mood -1"
+                                ]
+                            },
+                            {
+                                "choice": "Bottom Option",
+                                "effects": [
+                                    "Energy +30",
+                                    "Stamina +20",
+                                    "Breath of Fresh Air hint +1",
+                                    "(random) Mood -1"
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]
